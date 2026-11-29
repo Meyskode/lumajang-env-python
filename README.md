@@ -1,6 +1,6 @@
 # Lumajang Environmental & Urban Python Scripts
 
-Hi! I am Meysha Cecilia Azzahra,a 7th-grade student from Lumajang, East Java, learning Python programming to analyze environmental and urban data.
+Hi! I am Meysha,a 7th-grade student from Lumajang, East Java, learning Python programming to analyze environmental and urban data.
 
 ## Projects Included
 - `river_flood_monitor.py`: Automated flood warning check using dictionaries and loops.
